@@ -2,6 +2,8 @@ import streamlit as st
 import joblib
 import numpy as np
 import os
+import warnings
+warnings.filterwarnings("ignore", category=UserWarning)
 
 # Memuat model
 model_path = os.path.join(
